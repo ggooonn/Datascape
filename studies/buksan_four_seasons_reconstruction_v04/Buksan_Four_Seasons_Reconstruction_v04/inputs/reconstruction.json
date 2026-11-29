@@ -1,0 +1,177 @@
+{
+  "canvas_mm": [
+    600,
+    900
+  ],
+  "seed": 260819,
+  "ink_phase_settle_s": [
+    30,
+    30,
+    30
+  ],
+  "material_wait_s": {
+    "light_to_medium": 300,
+    "medium_to_color": 180
+  },
+  "seasons": {
+    "spring": {
+      "tree_min_y": 482,
+      "height_scale": 0.89,
+      "tree_limit_mm": 139,
+      "companions": [],
+      "fine_budget": [
+        104,
+        133
+      ],
+      "fine_clearance": 1.55,
+      "rock_switch": 333,
+      "rock_families": [
+        "weathered",
+        "strata"
+      ],
+      "ground_preset": "checkpoint",
+      "color_gain": 1.0
+    },
+    "summer": {
+      "tree_min_y": 570,
+      "height_scale": 0.85,
+      "tree_limit_mm": 101,
+      "companions": [
+        [
+          150,
+          751,
+          30,
+          "W"
+        ],
+        [
+          185,
+          759,
+          39,
+          "U"
+        ],
+        [
+          371,
+          849,
+          53,
+          "W"
+        ],
+        [
+          394,
+          855,
+          32,
+          "B"
+        ],
+        [
+          493,
+          833,
+          40,
+          "B"
+        ],
+        [
+          537,
+          786,
+          43,
+          "U"
+        ]
+      ],
+      "fine_budget": [
+        149,
+        156
+      ],
+      "fine_clearance": 1.45,
+      "rock_switch": 334,
+      "rock_families": [
+        "strata",
+        "weathered"
+      ],
+      "ground_preset": "light",
+      "color_gain": 1.23
+    },
+    "autumn": {
+      "tree_min_y": 620,
+      "height_scale": 0.72,
+      "tree_limit_mm": 88,
+      "companions": [
+        [
+          125,
+          758,
+          29,
+          "U"
+        ],
+        [
+          170,
+          788,
+          35,
+          "W"
+        ],
+        [
+          444,
+          765,
+          42,
+          "W"
+        ],
+        [
+          461,
+          779,
+          24,
+          "U"
+        ]
+      ],
+      "fine_budget": [
+        117,
+        100
+      ],
+      "fine_clearance": 1.63,
+      "rock_switch": 298,
+      "rock_families": [
+        "jointed",
+        "strata"
+      ],
+      "ground_preset": "checkpoint",
+      "color_gain": 1.06
+    },
+    "winter": {
+      "tree_min_y": 615,
+      "height_scale": 0.75,
+      "tree_limit_mm": 78,
+      "companions": [
+        [
+          195,
+          823,
+          56,
+          "W"
+        ],
+        [
+          254,
+          840,
+          26,
+          "U"
+        ],
+        [
+          389,
+          808,
+          46,
+          "W"
+        ],
+        [
+          463,
+          759,
+          31,
+          "U"
+        ]
+      ],
+      "fine_budget": [
+        88,
+        51
+      ],
+      "fine_clearance": 1.72,
+      "rock_switch": 388,
+      "rock_families": [
+        "strata",
+        "jointed"
+      ],
+      "ground_preset": "light",
+      "color_gain": 0.78
+    }
+  }
+}
