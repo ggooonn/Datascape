@@ -1,0 +1,12 @@
+{
+  "status": "OPERATOR_APPROVED",
+  "basis": "Operator measurements and installed machine clearance knowledge",
+  "Z18_approved": true,
+  "XY_range_approved": true,
+  "F1200_approved": true,
+  "duration_approved": true,
+  "single_purge_approved": true,
+  "new_physical_test_performed_by_agent": false,
+  "additional_physical_test_required": false,
+  "COLOR_policy": "All actual pigment changes full 10 seconds; same material reload no wash"
+}

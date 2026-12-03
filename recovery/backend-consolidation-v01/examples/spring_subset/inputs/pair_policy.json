@@ -1,0 +1,21 @@
+{
+  "P2_already_displayed": true,
+  "artistic_status": "PHYSICALLY_PLOTTED_SATISFACTORY_USER_REPORT",
+  "global_artwork_offset_x_mm": 0,
+  "panels": [
+    "P1",
+    "P2"
+  ],
+  "physical_slot_order": [
+    "A2",
+    "A4",
+    "C1",
+    "A5",
+    "C3",
+    "C2",
+    "D1"
+  ],
+  "pressure_status": "LATEST_V03_PHYSICAL_REVISION_FROZEN",
+  "season": "spring",
+  "filename_prefix": "Datascape_Feedback_v04"
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "clearance_basis": "OPERATOR_MEASURED_AND_APPROVED",
+  "safe_tool_center_rectangle_xy": [
+    [
+      825,
+      30
+    ],
+    [
+      855,
+      60
+    ]
+  ],
+  "oscillation_endpoints_xy": [
+    [
+      825,
+      45
+    ],
+    [
+      855,
+      45
+    ]
+  ],
+  "station_center_xy": [
+    840,
+    45
+  ],
+  "contact_z": 18,
+  "feed_mm_min": 1200,
+  "active_wash_seconds": 10,
+  "comparison_wash_seconds": [
+    10,
+    15,
+    20
+  ],
+  "purge_seconds": 3,
+  "physical_wash_success": false,
+  "purge_raise_mm": 3,
+  "terminal_wash_seconds_per_visit": 10,
+  "purge_contacts": 1,
+  "status": "OPERATOR_APPROVED_FROZEN"
+}

@@ -1,0 +1,12 @@
+# AI handoff for Gemini and other development environments
+
+Datascape produces ink-and-pigment paintings on hanji from prepared landscape vectors. Start with `README.md`, `BACKEND_INTERFACE.md`, `MACHINE_CONFIGURATION.md` and `VALIDATION_REPORT.md`. Treat this package as Recovered Baseline v01, with an inherited October numeric backend and November stateful adapters, rather than a new version of the artwork.
+
+1. Extract the package and use Python 3.12 with `requirements.txt`. Run `python validation/generate_benchmark.py --out output/subset`. Compare the output SHA and audit with `validation/results/SUBSET_READBACK.json`.
+2. Run the full Spring pair when `examples/spring_pair` is present. Compare the 2,931 contacts, 221 loads and the expected SHA in `validation/results/P1P2_READBACK.json`. Run `compare_drawing.py` when the historical v04 G-code is available. Generated fixtures contain actual numeric motion and are for offline checks.
+3. Feed future artwork through the same prepared-pair interface, with authored pigment slot, normalized intent, physically calibrated vertex compression and complete parent/atomic identity. The renderer and plotter runner are independent. Never guess missing pressure sidecars from a screenshot or display SVG.
+4. Keep P1 and P2 on the original coordinate datum when using `--panel 0` or `--panel 1`. The benchmark necessarily validates a job with LIGHT, MEDIUM and COLOR. Extra stage modes, multiple machine layouts or a headless arbitrary SVG import require a separate documented interface decision.
+5. Carry the approved wash hash and operator evidence forward. Use the numerical report to distinguish source and output checks from physical clearance and material testing. Confirm scope if changing the machine datum, pigment loading, pressure mapping, cleaning, drying or parent atomicity.
+6. For new execution research, record source commit, input vector hashes, profile revision, old and new sequence records, runtime model and physical evidence independently. Preserve established artwork inputs and compare the serialized drawing blocks for backend-only changes. Isolate the November 9/16/18 four-phase studies, and select an experimental schedule only after the source and physical evidence supports it.
+
+The complete archive preserves the v04 and November 9 patch evidence and the later Spring implementations. The operational package keeps the reusable common backend and examples close to the commands needed for reproduction.

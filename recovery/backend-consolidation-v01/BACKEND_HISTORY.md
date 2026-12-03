@@ -1,0 +1,19 @@
+# Backend history
+
+Dates are in Asia/Seoul. Artifact timestamps and operator reports have distinct evidentiary roles.
+
+| Date | Checkpoint | Recovered evidence and status |
+|---|---|---|
+| Oct 25 | [PR #32](https://github.com/ggooonn/Datascape/pull/32), `eda6069b12c8785d458a0e8a567a9a86980bc394` | Common production modules, machine profiles and completed historical Spring ink-run feedback. Git commit author date can appear as Oct 24 in UTC. |
+| Oct 26–27 | [PR #35](https://github.com/ggooonn/Datascape/pull/35), [#43](https://github.com/ggooonn/Datascape/pull/43), [#44](https://github.com/ggooonn/Datascape/pull/44), [#45](https://github.com/ggooonn/Datascape/pull/45) | Source-preserving Spring experiments, contact-20 comparison, separate fine brush profiles and source-atomic P2 color reload at 600 mm or 15 contacts. The review branches retain specific test assumptions. |
+| Oct 31–Nov 2 | E2R2 v03 physical execution revision | Library source/audits plus WET exports. Spring reports record successful plotted work. The exact file hash streamed in every historical run remains unverified. |
+| Nov 3–4 | Exhibition v03 | Recovered `Datascape_P3P4_ENHANCED_WASH_v03.zip`, including the original P4 integrated WET program, source, numerical command and readback/runtime records. Operator history reports exhibited P3/P4 plotting. Exact runtime logs and complete physical validation by job remain missing. |
+| Nov 5 | Backend v04 | Recovered separate 12-job WET ZIP and source/audit ZIP. Shallow PURGE height, widened water swath, 15 s modeled washing and dependency-aware pigment ordering. v04 explicitly marks its new process settings as pending physical qualification. |
+| Nov 8–9 | Approved washing and seasonal review v02 | Source and emitted numerical wash fixture. Operator measurements and machine clearance informed acceptance of F1200/Z18 and a single purge. Seasonal changes remained visual candidates. |
+| Nov 9 | Common wash integrity patch | Two verified replacement modules now require the frozen settings hash at reusable entry points. Accepted numeric commands were byte-identical in the historical and rerun patch comparison. Nine prospective WET jobs remained pending artistic selection. |
+| Nov 9, later | Spring Layering v01 | Recovered four-phase ink scheduler, A/B/C experiments, 0/30/60 s settling and limited physical-test coupons. Candidate C replays 17 existing trajectories (+1.239 m). Archived numerical/source validation passed. Physical selection pending. |
+| Nov 16 | Spring Fine-Stroke v02 | Recovered high-density experimental source, four spatially ordered ink phases, 30 s settling and two limited coupons. Original common washing retained. Pressure, dilution and near-neighbor ordering remained trial parameters. |
+| Nov 18 | Spring Refinement v03 | Latest recovered execution study with source and schedule. LIGHT early/late → MEDIUM early/late → COLOR, three 30 s rests and 300/180 s major waits. Modeled 224.62 min, 153 ink and 138 color loads, 25 cleanings, 27 water visits, 25 purges. Package contains digital candidates and no machine-send artifact. |
+| Nov 19–Dec 3 | Buildings, procedural catalog and Buksan reconstruction | No later common backend implementation or approved Spring production promotion was found in the inspected sources. [PR #49](https://github.com/ggooonn/Datascape/pull/49) is an artwork checkpoint. The Hanji dot backend and its contact-count decisions have their own lineage ([PR #33](https://github.com/ggooonn/Datascape/pull/33)). |
+
+October production modules are in the Git history on topic branches. November v04 source, approved washing, the guard patch and later Spring experiments were recovered from preserved packages and were not found committed in the inspected repository history. The detached November archive lineage remains independently attributable.
