@@ -1,0 +1,153 @@
+{
+  "version": "Recovered Baseline v01",
+  "recovered_on": "2026-12-03",
+  "physical_qualification": false,
+  "stable_source": "November 8 approved-washing v02 plus exact November 9 source patch",
+  "common_backend_git_reference": "eda6069b12c8785d458a0e8a567a9a86980bc394",
+  "latest_archived_experimental_source": "2026-11-18 Spring Refinement v03",
+  "scope": "public Git checkpoint with compact benchmark",
+  "sources": {
+    "Datascape_Spring_Refinement_v03_PACKAGE.zip": {
+      "created_at": "2026-11-18T08:31:08.827784+00:00",
+      "size_bytes": 121420394,
+      "sha256": "3359737a471fe6c389f22e4c48ea2d84716491c7eb171c4a7b2d846dff8aa68b"
+    },
+    "Datascape_Spring_FineStroke_v02_REVIEW_PACKAGE.zip": {
+      "created_at": "2026-11-16T09:00:47.814991+00:00",
+      "size_bytes": 102859340,
+      "sha256": "a553d078504c880f6c70b4d84fbbd822a595f64f94c455657ff026ebe9ed75ca"
+    },
+    "Datascape_Spring_Layering_v01_REVIEW_PACKAGE.zip": {
+      "created_at": "2026-11-09T06:00:07.341288+00:00",
+      "size_bytes": 137648215,
+      "sha256": "4c792e6ae8183b0ba64eeae2eb55e8d64a97287a363b26c40476fb7d533e0b22"
+    },
+    "Datascape_CHECKPOINT_2026-11-09_HANDOFF.zip": {
+      "created_at": "2026-11-09T02:07:19.886338Z",
+      "size_bytes": 3407248,
+      "sha256": "c38a6b8671027b3845104d749d4a638a8bb4f1b894fa7fc35e169ba6edbc677d"
+    },
+    "Datascape_CHECKPOINT_v02_APPROVED_WASHING_AND_SEASONAL_REVIEW.zip": {
+      "created_at": "2026-11-08T15:20:41.459258Z",
+      "size_bytes": 320894570,
+      "sha256": "c3d6b7cd2887761a4d4512ab71f8f6333a817d7c918833da765a3740be91412e"
+    },
+    "Datascape_CHECKPOINT_v02_PHASE1_WASH_TEST_CANDIDATE.zip": {
+      "created_at": "2026-11-08T13:53:29.172305Z",
+      "size_bytes": 367047,
+      "sha256": "38ca0390c1d421d8422fe833f074a8b37aa2c5db7e991d774f3c2040b884921a"
+    },
+    "Datascape_v04_SOURCE_AND_AUDITS.zip": {
+      "created_at": "2026-11-04T18:42:08.632926+00:00",
+      "size_bytes": 373818492,
+      "sha256": "60a8af288b0f0efe81093a221114d4f0e9568e07478ea633213a278bedb0768c"
+    },
+    "Datascape_Backend_v04_12_INTEGRATED_WET_ONLY.zip": {
+      "created_at": "2026-11-04T18:42:08.155735Z",
+      "size_bytes": 22689132,
+      "sha256": "10ee0268aa665aab5dc9c89a2a72d0ef4f65bf9b1e5cbc099c5d0fed39282a2c"
+    },
+    "Datascape_P3P4_ENHANCED_WASH_v03.zip": {
+      "created_at": "2026-11-02T17:30:49.297683+00:00",
+      "size_bytes": 97758517,
+      "sha256": "6198de57d47b154a0eb38ab006ebc02e98033cc4a65775b49acf83a85ae710fc"
+    },
+    "Datascape_Wash_Test_10_15_20_v03.zip": {
+      "created_at": "2026-11-02T17:27:06.599623+00:00",
+      "size_bytes": 11905,
+      "sha256": "42888c1b512a907ba678106903ad1c482e9b213ddf4cb334041fa89ffa33a3df"
+    },
+    "E2R2_v03_P1P2_Physical_Execution_Revision.zip": {
+      "created_at": "2026-10-31T18:36:18.993461Z",
+      "size_bytes": 97317275,
+      "sha256": "315fcac0c77efabeed28b12b75fe568d4a04722695dab15ee2525930c1c218e9"
+    }
+  },
+  "public_configuration_note": "Historical operator identity and attachment label omitted; frozen cleaning profile hash and approval flags preserved.",
+  "files": {
+    "AI_HANDOFF.md": "72bdbd872bdd4a02877e011ab44021cb436c23622a72075c9b7077f6a1d06896",
+    "BACKEND_ARCHITECTURE.md": "add7262960fd555908088933f8f20044526f1918adb170cabcbb41d066d1af3b",
+    "BACKEND_HISTORY.md": "4cad7b1ae7f36ce3560ee6b54b0047da42f6b5699b7105640eafeff9cb2c9ef6",
+    "BACKEND_INTERFACE.md": "6107b56a1943ce962936dfd6caaed96701b54a36e8b6a8d9ad31b9757acf6095",
+    "CHANGELOG.md": "53437cb9025f0f064d99247a7ba31d0e2b6320dece1a16fb74215c4443ff9748",
+    "LICENSE": "c456e2bcb80f4d3377aa83f446ed49b9d6587cea5bbf03dc492a3c41dce24725",
+    "MACHINE_CONFIGURATION.md": "c740ed004ce88e5dd091ba276092e15cd4a9d83067c5483e47f3ed471e163926",
+    "PHYSICAL_CALIBRATION.md": "f975a5da85ed423fcc7510f1397a705c64913b620a4ab422b20f8aa0c2ed68a8",
+    "README.md": "e9f5ce8d97bcb59cdd2ed6567c8e69bc4be95fbd9c0cee15e74d8eae2c3dc82d",
+    "UNRESOLVED_ITEMS.md": "6e819970f70e6059d714d2db6c92f602bc4a095896a1e1bbae2bf4f806e56585",
+    "VALIDATION_REPORT.md": "669db8f3cb86c1205099945b288d7cd1be40489a242093c2d60afeff00439108",
+    "config/config.X860.Y900.UNCHANGED.yaml": "e6ad5c85b224bc56e3652b2666e29fb8196f95325ca4da471fc6e440f54ad949",
+    "examples/spring_subset/inputs/pair_policy.json": "a3e94a33dac074bcca7b0995ecb0cf8073e8d0c45a877c528ca1336be65ce594",
+    "examples/spring_subset/prepared/parents.json.gz": "7e9fbcc66ead12044fad61e76b9ba2194fcef68a8cf469810ac774e9142b83ab",
+    "examples/spring_subset/prepared/pressure_rows.json.gz": "f05eab7a44fe289c6555bd5e8f00e2715165fa4e4488289462f2e40f73f6b641",
+    "inputs/FROZEN_WASH_PROFILE.json": "ec935c8a6b64678df6aef6928947e38a8a81669977c9ac22f22fe02093cd35fb",
+    "inputs/R03h_color.json": "551260a688036198e302458e83874137667a98c730f0c2b73a6d639f083ff778",
+    "inputs/R03h_ink.json": "75b8acbdf4e8631c1d5d71793ca2ffb757ebd73304efd7593ed3ee6d98e29ec6",
+    "inputs/checkpoint_v02_cleaning.json": "ac002a6ba44b1d16febc5725876008216c0adfcc0b26ea9e6e9fad7130e7d889",
+    "inputs/execution_settings.json": "776c22f7f2af5a949d3f9c371ee2055c4504b4891b5334b3c84742b05dc893b3",
+    "inputs/operator_approval.json": "639fff6e64654c8b44fdd64699389451f7f0ce28005f86e60d013aa6d60ade2a",
+    "inputs/palette.spring_v13.json": "36ef7d125d447f5b38b2e914f96427536251964b41cb63f2fc2fde0b484b4adb",
+    "inputs/washing_settings.json": "f4c4331962984ec1fc1f83f96887be300db7105d036a429812a19531ef8af443",
+    "reference/checkpoint_2026-11-09_before_patch/checkpoint_cleaning.py": "b38ef7dcdbf51ac6af667969e569836091a1b1ee70f187130af317e6b7fc7fb6",
+    "reference/checkpoint_2026-11-09_before_patch/enhanced_washing.py": "5a642246a6eb5af718db59bc44363fc07a507ece75e7f557b82cd1d2cac3efb3",
+    "reference/r03h/reference/backend/src/datascape/__init__.py": "5826f012814ad6191f5a7f6a90613c7b27725f1834593e607a84d3f4ad6963cc",
+    "reference/r03h/reference/backend/src/datascape/gcode/__init__.py": "6faf15121e578551f22a45a50e0bcea614139ed3a713ca5fe2b13cdc0d55c00c",
+    "reference/r03h/reference/backend/src/datascape/gcode/__main__.py": "e9bb662d8bfbc858ee78c81733d367636b91475827f2ac915e31a5e1b7234de8",
+    "reference/r03h/reference/backend/src/datascape/gcode/binding.py": "2bc3359b16ce683722311ebc535ce97c8ac588139849c975465a453e814bcf4c",
+    "reference/r03h/reference/backend/src/datascape/gcode/calibration.py": "9d4f2aa97e661918a1a7663336b11bc0afd8e23db23a8d25056f6f457323faa7",
+    "reference/r03h/reference/backend/src/datascape/gcode/clipping.py": "0c649723cb5c3e59813d524da8bac44b173185208e181f4bf09abf1fbb610623",
+    "reference/r03h/reference/backend/src/datascape/gcode/estimation.py": "ffa642c6f111cb7597fa7b481984e99336152a556ff5d92122cb1130b54ad356",
+    "reference/r03h/reference/backend/src/datascape/gcode/export.py": "6055636b1f3ebca097888f51473e9f2ece669dd30ed608301befd096232dd6f8",
+    "reference/r03h/reference/backend/src/datascape/gcode/io.py": "30fd2258faeba23af271aeaf14e122372168313ec1e2ca60e41c9153ee2c3951",
+    "reference/r03h/reference/backend/src/datascape/gcode/layout.py": "f014f4af989ae73e0fa0029fd551f9d6164dc89cd184252ef250fbbba65ac8f6",
+    "reference/r03h/reference/backend/src/datascape/gcode/models.py": "169cdadcbac9022d76c76c7ac511ab46d1cd82af169d8f4cf4a9d4effefd9479",
+    "reference/r03h/reference/backend/src/datascape/gcode/motion.py": "db9946d13d0c559dffb74130c40e020ef2854098660378b28915d7e87aa3085a",
+    "reference/r03h/reference/backend/src/datascape/gcode/offline.py": "e1c94ec3c8a5eea084bcb241fdac520db05d10ed18e3101451082b5e0c85e42f",
+    "reference/r03h/reference/backend/src/datascape/gcode/planning.py": "cbe474c1b06d1868c0d3c666a8d5c95c10ac70555d7953d4c2e20488480a70e8",
+    "reference/r03h/reference/backend/src/datascape/gcode/production/__init__.py": "c7bbd6538b71cb2af56e94c34d8e8beb206287eb59e877390956a84ff624a004",
+    "reference/r03h/reference/backend/src/datascape/gcode/production/__main__.py": "92f28e8b768b652ab69e754349a5831e2009003b9a0dcfff236c7cf1acea53c9",
+    "reference/r03h/reference/backend/src/datascape/gcode/production/benchmark.py": "4c1f352830ea53fd37a3bb9499f196d92a20bf50bbefaed00a6927d28f79c3be",
+    "reference/r03h/reference/backend/src/datascape/gcode/production/calibration_jobs.py": "8fe105ca0e4382f6b6289e431bf324cf035b1a300c6cddee56efea6fb8fa3a55",
+    "reference/r03h/reference/backend/src/datascape/gcode/production/costs.py": "5172383a1a92a814a3d8e30adc27f4970a2841d1037666eb3d7f5422096e5ac3",
+    "reference/r03h/reference/backend/src/datascape/gcode/production/exporter.py": "b6e850d55aae9fd7aa54433e84f5387002c7914317cca56110e99ba3c287554e",
+    "reference/r03h/reference/backend/src/datascape/gcode/production/integrated_benchmark.py": "fe108f464ef568c19ed2b099354fd69547399111cc5b02151374f3359243ad9d",
+    "reference/r03h/reference/backend/src/datascape/gcode/production/motion_comparison.py": "0782a940a643271c5a11051695f2ccec51a24d3c63386dcae13f93aeed20dd38",
+    "reference/r03h/reference/backend/src/datascape/gcode/production/profiles.py": "dc6c0a527302c7f1b824a6dd4c4792602c3ddd51597722ad6041d4f7ec607b01",
+    "reference/r03h/reference/backend/src/datascape/gcode/production/sequence.py": "7e5c7acaec53793f4e24f24e616260db9d6ce53a0c60b5778ff1d0392801bfbc",
+    "reference/r03h/reference/backend/src/datascape/gcode/production/timing.py": "66814c7b2cee2c4f5490be107e2d5365ea2160250a316669261db08a2d186845",
+    "reference/r03h/reference/backend/src/datascape/gcode/production/trajectory.py": "9ad48b57bb668723c28ac40f41531c052ad32e426bf37e818cd30d5718c8a4d8",
+    "reference/r03h/reference/backend/src/datascape/gcode/review.py": "8679359d6ac65102e76a3918b92927cac32ac70a3359b87eef493e3148cf7ce4",
+    "reference/r03h/reference/backend/src/datascape/gcode/scheduling.py": "247da457d16d7ac5a93d9db2c9609841a46e29a8380736d2984328bb9cefb0f1",
+    "reference/r03h/reference/backend/src/datascape/gcode/stations.py": "2f98e39558df402518d9724fc5c3b5b04223aa1f22af327d31fece8a507fcb6f",
+    "reference/r03h/reference/backend/src/datascape/gcode/validation.py": "4ccebb4d4f839a3ab827c4dc2b130bf2dead5f28f3528dd02ceebdc60b4533b3",
+    "reference/r03h/source/geometry.py": "f2a0816aee8abe7a125877d5eaff6f967e8bbb3d32f0e17d52e8ba18b08b94bf",
+    "reference/r03h/source/legacy_scheduler.py": "20e15eea57eda21d103ea82fdea50535a9c5dc36a82ceeca44c957676fd6ee67",
+    "reference/r03h/source/package_delivery.py": "08309209ee65112c32bfcd662bee25ae55b0cc77f5346e56a91a5234e2f2922a",
+    "reference/r03h/source/production.py": "a08d0054ce11d240e3778eb22e1aa39a49b4ea6ec17988752f4e261041eb4abf",
+    "reference/r03h/source/reports.py": "93e77b893c024f7b942df5066578efb882aef1bc20af49e3cc2be3f92f0d5ec8",
+    "reference/r03h/source/reproduce.py": "0de1d38051ae51383cfeed4871ea82d5233ad43ac193616e5f802dda8c71d7ee",
+    "reference/r03h/source/run.py": "9e3318e63a1b1d857f35670579ca7fc683e8b7fdb47fa992a2b49a694e7aa37b",
+    "reference/r03h/source/verification.py": "63b033037448152608ace77ed3ed0fd41b14731522298677ca0cd83c76722e54",
+    "reference/v04_mixed_profile.json": "e66c287fff098ef45aeb696c0a619994138e9bc8c9d2e51280915bbe713d59bd",
+    "requirements.txt": "5576b18cacad0e392a7106ec5633effe99afb5544205e5a5c4f5874827a0c135",
+    "source/artwork.py": "332187962d75ee1e610b24394a623bec1a60755b868e68f455669d5e03d4572d",
+    "source/checkpoint_cleaning.py": "4264c7e47d954cdeb1eac7a4ae51e59dccbd73612b85deb41fb77e2992746968",
+    "source/color_schedule.py": "973e5f0f864e835671c0cfffcd90e84a0a1786f6dd38fca4a49219fe29d6ba3f",
+    "source/engine.py": "176c1c9705be28454dab4a7c3e316aaf38587e4b9fd2d6c12dc6740db19dddea",
+    "source/enhanced_washing.py": "0738f22560e03d0919622b88c63639b15e0a5501063a68c3e9fd6b39ded379e5",
+    "source/exhibition_generate.py": "2629d954e91b8a07371b61b90626c70f93c3765dc113fe94dfedee4e800f566c",
+    "source/timing_trace.py": "590987492c4036e7384bf23dc502f8ff7cc003dab395252ca8d55a1e94b3c5ae",
+    "source/utils.py": "42ea47a2b3cedce122d5af6162b6dbf4f0a5a9f91c3be8a3b7a922757d92361e",
+    "source/verify_approved_washing.py": "27f4dc7d1072fef7de29edb318997936334b5787ea354a25e384022a6cd9d56d",
+    "validation/compare_drawing.py": "a664af1544166ef3fa6311500a5e5f1c0a970213e1c000b91941bae7470cf82d",
+    "validation/generate_benchmark.py": "5e65821680f84e53c576d4591f9e1b7df9c24dc9b515c85ff6c0d8e8a16e0dcb",
+    "validation/results/APPROVED_WASHING_AUDIT.json": "e3921d6af8a2aa4e991c1a56968babeb311dd24625f9ccb6bf21a9314bd126ef",
+    "validation/results/NOV09_PATCH_RETEST.json": "261c311711ee6e0365e328b17cbd3535144f939ea41bd4d971adcca18a62184a",
+    "validation/results/P1P2_DRAWING_COMPARISON.json": "a9b634629a6847ca8cc4031558a0dc73b032d287099dd3b1ca32cb712f519b1b",
+    "validation/results/P1P2_READBACK.json": "ab43492685f4b0fffe879ebd9256fcc30f64a4c02aff16a62b74c5c080f6b8eb",
+    "validation/results/P1_PANEL_READBACK.json": "40e1de6b80cddf9a5917ea6860392b82d13e158815e12eb402d5c6fa07368db2",
+    "validation/results/PR32_TESTS.txt": "88006aaf425e2fb335dbfd7cadbed59081df19d9cc173fce8dea1cb7cb0bd4fb",
+    "validation/results/SUBSET_READBACK.json": "5a1bd65514c80e9ddf17bea8c98b02570bb00b014bcfd705f4ce3d5bcb0dc601",
+    "validation/results/WASHING_RUNTIME_AND_EVENTS.csv": "299594c2581190f8bfea253539e6c9cc98103bf5a0a968ab5e0602f99a0ffda0"
+  }
+}

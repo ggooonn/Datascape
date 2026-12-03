@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "accepted_wash_numeric_commands_identical": true,
+  "accepted_stage_color_terminal_commands_identical": true,
+  "results": [
+    {
+      "test_command_sha256": "2b8f28b058feb0ce088fe0d51549b67f1d3386e81fb27378bb27d0e117d532ff",
+      "adapter_command_sha256": "94f01f452e4aad6bf8ca32bd5e08e703ebd4a8186be29e9da673c3ae7282ea8d"
+    },
+    {
+      "test_command_sha256": "2b8f28b058feb0ce088fe0d51549b67f1d3386e81fb27378bb27d0e117d532ff",
+      "adapter_command_sha256": "94f01f452e4aad6bf8ca32bd5e08e703ebd4a8186be29e9da673c3ae7282ea8d",
+      "frozen_config_accepted": true,
+      "changed_config_blocked_before_motion": 3,
+      "physical_approval_requested": false
+    }
+  ],
+  "patch_files": [
+    "checkpoint_cleaning.py",
+    "enhanced_washing.py"
+  ]
+}

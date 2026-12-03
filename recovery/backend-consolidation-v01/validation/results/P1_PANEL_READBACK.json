@@ -1,0 +1,43 @@
+{
+  "contacts": 1341,
+  "loads": 112,
+  "stages": [
+    "LIGHT_INK",
+    "MEDIUM_INK",
+    "COLOR"
+  ],
+  "reload_limits_mm_and_contacts": [
+    [
+      1200,
+      20
+    ],
+    [
+      600,
+      15
+    ]
+  ],
+  "parked_drying_seconds": [
+    300.0,
+    180.0
+  ],
+  "wash_sequences": {
+    "interstage": 2,
+    "pigment_change": 19,
+    "terminal": 1
+  },
+  "water_visits": 24,
+  "purge_contacts": 22,
+  "active_wash_seconds_range": [
+    9.999999999966349,
+    9.999999999969077
+  ],
+  "modeled_runtime_seconds": 4708.767952715989,
+  "physical_validation": false,
+  "gcode_sha256": "d692c0423123ded1d56651111684578d7758dcf71cc9df74c6b0b9668990f405",
+  "station_transfer_bounds_and_pressure_readback_passed": true,
+  "inputs_sha256": {
+    "inputs/pair_policy.json": "a3e94a33dac074bcca7b0995ecb0cf8073e8d0c45a877c528ca1336be65ce594",
+    "prepared/pressure_rows.json.gz": "d8e5eceb8fa3888392bc52dab8b189a7a3bba2ed657d87d315f44c386fc472b8",
+    "prepared/parents.json.gz": "84800856dcfd750d7415eb9d1888a2c3fcb53bde47c9a9087554a9fd9c9504d2"
+  }
+}
